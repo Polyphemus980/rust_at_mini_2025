@@ -1,0 +1,1 @@
+1: true 5: true 25: true 125: false 625: true 3125: false 15625: false 78125: false 390625: true 1953125: true 
